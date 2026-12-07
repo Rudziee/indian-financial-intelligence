@@ -80,3 +80,6 @@ The analysis is exploratory. Some company-year financial figures may require add
 B.Tech – Computer Science / Data Science
 
 Manipal University Jaipur
+## Power BI Dashboard Preview
+
+![Indian Financial Intelligence Dashboard](reports/dashboard_preview.png)
